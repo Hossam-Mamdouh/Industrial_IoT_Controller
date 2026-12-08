@@ -51,7 +51,7 @@ An ESP32-based industrial interface PCB for monitoring sensors and controlling i
 
 ## Opening the Project
 
-1. Install [KiCad](https://www.kicad.org/) 9 or a compatible recent release.
+1. Install [KiCad](https://www.kicad.org/) 10.
 2. Open `Industrial_IoT_Controller.kicad_pro`.
 3. Review the schematic and PCB before fabrication.
 4. Export manufacturing files if you make design changes.
@@ -78,4 +78,7 @@ This project is licensed under the MIT License. See [LICENSE](LICENSE).
 
 ## Author
 
-Hossam Mamdouh
+**Hossam Mamdouh** — Embedded Systems Engineer
+
+- [Portfolio](https://hossam-mamdouh.github.io/)
+- [LinkedIn](https://www.linkedin.com/in/hossam-mamdouh/)
