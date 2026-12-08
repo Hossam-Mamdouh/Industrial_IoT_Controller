@@ -4,9 +4,10 @@ An ESP32-based industrial interface PCB for monitoring sensors and controlling i
 
 ## Preview
 
-![Industrial IoT Controller PCB render](Photos/Industrial_IoT_Controller.png)
-
-![Industrial IoT Controller animation](Photos/Industrial_IoT_Controller.gif)
+<p align="center">
+  <img src="Photos/Industrial_IoT_Controller.png" width="49%" alt="Industrial IoT Controller PCB render">
+  <img src="Photos/Industrial_IoT_Controller.gif" width="49%" alt="Industrial IoT Controller PCB animation">
+</p>
 
 ## Features
 
