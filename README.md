@@ -1,6 +1,7 @@
 # Industrial IoT Controller
 ![Industrial IoT Controller PCB](Photos/Industrial_IoT_Controller.png)
-An ESP32-based industrial control PCB designed for monitoring field signals and switching external loads. The project includes a KiCad schematic and PCB layout, rendered board images, a 3D model, and fabrication outputs ready for PCB production.
+
+An ESP32-based industrial control PCB designed to monitor field signals and switch external loads. The project includes a KiCad schematic and PCB layout, rendered board images, a 3D model, and fabrication outputs ready for PCB production.
 > **Safety notice:** This board is intended for low-voltage control and industrial automation work. Relay, input, and power terminals may be connected to hazardous voltage or current. An appropriately qualified person should verify isolation, wiring, protection, ratings, and grounding before energizing a production installation.
 ## Project Overview
 **Industrial IoT Controller** is an ESP32-WROOM-32E control board with interfaces commonly used in industrial systems:
